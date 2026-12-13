@@ -64,15 +64,17 @@
 				/>
 			</div>
 			<!-- Status Badge -->
-			<div
-				class="absolute bottom-2 right-2 md:bottom-3 md:right-3 z-20 bg-(--light) border border-(--border-light) rounded-full flex items-center p-1.5 md:p-2 cursor-pointer shadow-lg hover:pr-3 md:hover:pr-4 group/badge transition-all duration-300"
-			>
-				<span class="shrink-0 leading-none text-base md:text-md">🚀</span>
-				<span
-					class="text-[10px] md:text-xs text-(--text-light) font-medium max-w-0 opacity-0 overflow-hidden whitespace-nowrap transition-all duration-300 group-hover/badge:max-w-xs group-hover/badge:ml-1.5 md:group-hover/badge:ml-2 group-hover/badge:opacity-100"
+			<div class="absolute bottom-2 right-2 md:bottom-3 md:right-3 z-50 w-[30px] h-[30px] md:w-[34px] md:h-[34px]">
+				<div
+					class="absolute top-0 left-0 bg-(--light) border border-(--border-light) rounded-full flex items-center p-1.5 md:p-2 cursor-pointer shadow-lg hover:pr-3 md:hover:pr-4 group/badge transition-all duration-300"
 				>
-					Hello World
-				</span>
+					<span class="shrink-0 leading-none text-base md:text-md">🚀</span>
+					<span
+						class="text-[10px] md:text-xs text-(--text-light) font-medium max-w-0 opacity-0 overflow-hidden whitespace-nowrap transition-all duration-300 group-hover/badge:max-w-xs group-hover/badge:ml-1.5 md:group-hover/badge:ml-2 group-hover/badge:opacity-100"
+					>
+						Hello World
+					</span>
+				</div>
 			</div>
 		</div>
 
