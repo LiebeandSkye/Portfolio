@@ -767,12 +767,12 @@ const ImmersiveSakuPilot = () => {
                                 <motion.div
                                     animate={{ y: [0, -8, 0] }}
                                     transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
-                                    className="relative z-10 w-28 h-28 sm:w-36 sm:h-36 flex items-center justify-center select-none pointer-events-none"
+                                    className="relative z-10 w-28 h-28 sm:w-36 sm:h-36 rounded-full flex items-center justify-center select-none pointer-events-none"
                                 >
                                     <img
                                         src={SakuPilotIcon}
                                         alt="SakuPilot"
-                                        className="w-full h-full object-contain filter drop-shadow-[0_16px_20px_rgba(0,0,0,0.45)] drop-shadow-[0_4px_8px_rgba(0,0,0,0.25)] drop-shadow-[0_1px_2px_rgba(255,255,255,0.2)] select-none pointer-events-none"
+                                        className="w-full h-full rounded-full object-contain filter drop-shadow-[0_16px_20px_rgba(0,0,0,0.35)] select-none pointer-events-none"
                                         draggable={false}
                                     />
                                 </motion.div>
@@ -838,11 +838,11 @@ const ImmersiveSakuPilot = () => {
                                         transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
                                         className="relative flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center select-none"
                                     >
-                                        <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_4px_12px_rgba(0,0,0,0.2)] animate-pulse" />
+                                        <div className="absolute inset-0 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_4px_12px_rgba(0,0,0,0.2)] animate-pulse" />
                                         <img
                                             src={SakuPilotIcon}
                                             alt="SakuPilot"
-                                            className="relative z-10 w-full h-full object-contain p-1 filter drop-shadow-[0_4px_8px_rgba(0,0,0,0.4)] select-none pointer-events-none"
+                                            className="relative z-10 w-full h-full rounded-full object-contain select-none pointer-events-none"
                                             draggable={false}
                                         />
                                     </motion.div>
@@ -996,11 +996,11 @@ const ChatMessage = ({
         >
             {!isUser && (
                 <div className="relative mt-0.5 flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center select-none">
-                    <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_4px_12px_rgba(0,0,0,0.15)]" />
+                    <div className="absolute inset-0 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_4px_12px_rgba(0,0,0,0.15)]" />
                     <img
                         src={SakuPilotIcon}
                         alt="SakuPilot"
-                        className="relative z-10 w-full h-full object-contain p-1 filter drop-shadow-[0_4px_6px_rgba(0,0,0,0.35)] drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)] select-none pointer-events-none transition-transform duration-200 hover:scale-110"
+                        className="relative z-10 w-full h-full rounded-full object-contain select-none pointer-events-none transition-transform duration-200 hover:scale-110"
                         draggable={false}
                     />
                 </div>
