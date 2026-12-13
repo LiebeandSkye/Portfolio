@@ -78,14 +78,14 @@
 			<button
 				onclick={handleOpenChat}
 				aria-label="Open SakuPilot"
-				class="fixed bottom-0 right-1 md:w-34 md:h-40 w-24 h-28 text-white bg-transparent flex items-center justify-center hover:scale-105 transition-transform z-40 cursor-pointer"
+				class="fixed bottom-4 right-4 w-16 h-16 md:w-20 md:h-20 rounded-full bg-transparent flex items-center justify-center hover:scale-105 transition-transform z-40 cursor-pointer shadow-[0_8px_24px_rgba(0,0,0,0.25)] dark:shadow-[0_8px_24px_rgba(0,0,0,0.5)]"
 			>
 				<img
 					src={SakuPilotIcon}
 					alt="SakuPilot"
-					width="144"
-					height="144"
-					class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full select-none pointer-events-none"
+					width="80"
+					height="80"
+					class="w-full h-full rounded-full object-contain select-none pointer-events-none"
 					draggable={false}
 				/>
 			</button>

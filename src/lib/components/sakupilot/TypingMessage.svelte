@@ -15,12 +15,12 @@
 		class="relative mt-0.5 flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center select-none"
 	>
 		<div
-			class="absolute inset-0 rounded-2xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_4px_12px_rgba(0,0,0,0.15)]"
+			class="absolute inset-0 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_4px_12px_rgba(0,0,0,0.15)]"
 		></div>
 		<img
 			src={SakuPilotIcon}
 			alt="SakuPilot"
-			class="relative z-10 w-full h-full object-contain p-1 filter drop-shadow-[0_4px_6px_rgba(0,0,0,0.35)] drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)] select-none pointer-events-none"
+			class="relative z-10 w-full h-full rounded-full object-contain select-none pointer-events-none"
 			draggable={false}
 		/>
 	</div>

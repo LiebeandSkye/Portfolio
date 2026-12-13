@@ -54,12 +54,12 @@
 			<div in:fly={{ y: 6, duration: 200 }} class="flex flex-col gap-2">
 				<div class="flex items-center gap-2.5 mb-1">
 					<div
-						class="relative w-9 h-9 rounded-xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 flex items-center justify-center flex-shrink-0 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
+						class="relative w-9 h-9 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 flex items-center justify-center flex-shrink-0 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
 					>
 						<img
 							src={SakuPilotIcon}
 							alt="SakuPilot"
-							class="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] select-none pointer-events-none"
+							class="w-full h-full object-contain select-none pointer-events-none"
 							draggable={false}
 						/>
 					</div>
@@ -95,12 +95,12 @@
 			>
 				{#if !isUser}
 					<div
-						class="relative flex-shrink-0 w-9 h-9 rounded-xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 flex items-center justify-center mt-0.5 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
+						class="relative flex-shrink-0 w-9 h-9 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 flex items-center justify-center mt-0.5 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
 					>
 						<img
 							src={SakuPilotIcon}
 							alt="SakuPilot"
-							class="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] select-none pointer-events-none"
+							class="w-full h-full object-contain select-none pointer-events-none"
 							draggable={false}
 						/>
 					</div>
@@ -158,12 +158,12 @@
 		{#if isThinking}
 			<div class="flex items-center gap-2.5">
 				<div
-					class="relative flex-shrink-0 w-9 h-9 rounded-xl bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 flex items-center justify-center shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
+					class="relative flex-shrink-0 w-9 h-9 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 flex items-center justify-center shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_2px_8px_rgba(0,0,0,0.15)] select-none"
 				>
 					<img
 						src={SakuPilotIcon}
 						alt="SakuPilot"
-						class="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] select-none pointer-events-none"
+						class="w-full h-full object-contain select-none pointer-events-none"
 						draggable={false}
 					/>
 				</div>

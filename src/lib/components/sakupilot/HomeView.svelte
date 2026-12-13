@@ -23,12 +23,12 @@
 			class="absolute inset-0 rounded-full bg-gradient-to-b from-white/30 via-neutral-500/20 to-black/40 dark:from-white/15 dark:via-neutral-700/20 dark:to-black/60 blur-[3px] opacity-90 pointer-events-none"
 		></div>
 		<div
-			class="absolute inset-[3px] bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 rounded-full flex items-center justify-center p-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.2)] select-none"
+			class="absolute inset-[3px] bg-(--pixel2) border border-black/10 dark:border-white/10 rounded-full overflow-hidden flex items-center justify-center shadow-[inset_0_2px_4px_rgba(255,255,255,0.2)] select-none"
 		>
 			<img
 				src={SakuPilotIcon}
 				alt="SakuPilot"
-				class="w-full h-full object-contain filter drop-shadow-[0_8px_12px_rgba(0,0,0,0.35)] select-none pointer-events-none"
+				class="w-full h-full object-contain select-none pointer-events-none"
 				draggable={false}
 			/>
 		</div>

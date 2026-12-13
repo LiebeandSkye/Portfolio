@@ -303,12 +303,12 @@
 		<div class="flex-shrink-0 p-4 border-b border-(--border-light) flex justify-between items-center">
 			<div class="flex items-center gap-2">
 				<div
-					class="relative w-7 h-7 rounded-lg bg-gradient-to-b from-white/20 via-(--pixel2) to-black/20 dark:from-white/10 dark:via-(--pixel2) dark:to-black/40 border border-black/10 dark:border-white/10 flex items-center justify-center shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] select-none"
+					class="relative w-7 h-7 rounded-full overflow-hidden bg-(--pixel2) border border-black/10 dark:border-white/10 flex items-center justify-center shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] select-none"
 				>
 					<img
 						src={SakuPilotIcon}
 						alt="SakuPilot"
-						class="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] select-none pointer-events-none"
+						class="w-full h-full object-contain select-none pointer-events-none"
 						draggable={false}
 					/>
 				</div>
