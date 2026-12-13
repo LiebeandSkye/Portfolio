@@ -48,37 +48,6 @@ const PrivateRepoModal = ({ isOpen, onClose, projectTitle }) => {
             >
                 {/* Mascot stage — sits on top of the window like a sticker on a
                     laptop lid. Ground shadow + ambient glow sell the depth. */}
-                <div
-                    className="pr-anim-mascot absolute left-1/2 -top-[86px] -translate-x-1/2 z-20 w-[220px] flex flex-col items-center pointer-events-none"
-                    style={{ animation: 'prRepoMascotIn 0.5s 0.05s cubic-bezier(0.34, 1.56, 0.64, 1) both' }}
-                    aria-hidden="true"
-                >
-                    {/* Ambient light source behind the mascot — implies volume, not just a flat cutout */}
-                    <div
-                        className="absolute top-[18px] left-1/2 -translate-x-1/2 w-[150px] h-[150px] rounded-full opacity-70 dark:opacity-40"
-                        style={{
-                            background: 'radial-gradient(circle, rgba(84,174,255,0.35) 0%, rgba(84,174,255,0) 70%)',
-                            filter: 'blur(6px)',
-                        }}
-                    />
-
-                    <img
-                        src={sorryImg}
-                        alt=""
-                        className="pr-anim-float w-[132px] h-[132px] object-contain relative"
-                        style={{
-                            transform: 'rotate(-4deg)',
-                            filter: 'drop-shadow(0 22px 16px rgba(0,0,0,0.30)) drop-shadow(0 8px 8px rgba(0,0,0,0.20))',
-                            animation: 'prRepoFloat 3.6s ease-in-out 0.6s infinite',
-                        }}
-                    />
-
-                    {/* Ground shadow — pulses opposite the float so it reads as contact, not decoration */}
-                    <div
-                        className="pr-anim-shadow w-[86px] h-[14px] rounded-full bg-black/25 dark:bg-black/50 mt-1"
-                        style={{ filter: 'blur(4px)', animation: 'prRepoShadowPulse 3.6s ease-in-out 0.6s infinite' }}
-                    />
-                </div>
 
                 {/* The "window" — styled like a browser tab that just hit a private repo URL */}
                 <div className="relative bg-white dark:bg-[#0d1117] border border-[#d0d7de] dark:border-[#30363d] rounded-2xl shadow-[0_16px_40px_rgba(140,149,159,0.28)] dark:shadow-[0_16px_40px_rgba(1,4,9,0.7)] overflow-hidden">
