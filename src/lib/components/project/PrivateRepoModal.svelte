@@ -2,7 +2,6 @@
 	import { portal } from '$lib/actions/portal';
 	import Icon from '$lib/components/ui/Icon.svelte';
 	import { languageStore } from '$lib/stores/language.svelte';
-	import sorryImg from '$lib/assets/Tools/Sakupilot_sorry.png';
 
 	interface Props {
 		isOpen: boolean;
@@ -44,29 +43,6 @@
 			aria-modal="true"
 			aria-labelledby="private-repo-title"
 		>
-			<div
-				class="pr-anim-mascot absolute left-1/2 -top-[86px] -translate-x-1/2 z-20 w-[220px] flex flex-col items-center pointer-events-none"
-				style="animation: prRepoMascotIn 0.5s 0.05s cubic-bezier(0.34, 1.56, 0.64, 1) both"
-				aria-hidden="true"
-			>
-				<div
-					class="absolute top-[18px] left-1/2 -translate-x-1/2 w-[150px] h-[150px] rounded-full opacity-70 dark:opacity-40"
-					style="background: radial-gradient(circle, rgba(84,174,255,0.35) 0%, rgba(84,174,255,0) 70%); filter: blur(6px);"
-				></div>
-
-				<img
-					src={sorryImg}
-					alt=""
-					class="pr-anim-float w-[132px] h-[132px] object-contain relative"
-					style="transform: rotate(-4deg); filter: drop-shadow(0 22px 16px rgba(0,0,0,0.30)) drop-shadow(0 8px 8px rgba(0,0,0,0.20)); animation: prRepoFloat 3.6s ease-in-out 0.6s infinite;"
-				/>
-
-				<div
-					class="pr-anim-shadow w-[86px] h-[14px] rounded-full bg-black/25 dark:bg-black/50 mt-1"
-					style="filter: blur(4px); animation: prRepoShadowPulse 3.6s ease-in-out 0.6s infinite;"
-				></div>
-			</div>
-
 			<div
 				class="relative bg-white dark:bg-[#0d1117] border border-[#d0d7de] dark:border-[#30363d] rounded-2xl shadow-[0_16px_40px_rgba(140,149,159,0.28)] dark:shadow-[0_16px_40px_rgba(1,4,9,0.7)] overflow-hidden"
 			>
@@ -160,41 +136,8 @@
 			opacity: 1;
 		}
 	}
-	@keyframes -global-prRepoMascotIn {
-		from {
-			opacity: 0;
-			transform: translateX(-50%) scale(0.7) translateY(14px);
-		}
-		to {
-			opacity: 1;
-			transform: translateX(-50%) scale(1) translateY(0);
-		}
-	}
-	@keyframes -global-prRepoFloat {
-		0%,
-		100% {
-			transform: rotate(-4deg) translateY(0);
-		}
-		50% {
-			transform: rotate(-2deg) translateY(-6px);
-		}
-	}
-	@keyframes -global-prRepoShadowPulse {
-		0%,
-		100% {
-			transform: scale(1);
-			opacity: 0.25;
-		}
-		50% {
-			transform: scale(0.82);
-			opacity: 0.15;
-		}
-	}
 	@media (prefers-reduced-motion: reduce) {
-		.pr-anim-backdrop,
-		.pr-anim-mascot,
-		.pr-anim-float,
-		.pr-anim-shadow {
+		.pr-anim-backdrop {
 			animation: none !important;
 		}
 	}
